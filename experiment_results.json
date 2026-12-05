@@ -1,0 +1,66 @@
+{
+  "selected_model": {
+    "model_name": "SoftVoting(RandomForest + ExtraTrees + GradientBoosting + LogisticRegression)",
+    "roc_auc": 0.832857,
+    "accuracy": 0.795,
+    "precision": 0.819355,
+    "recall": 0.907143,
+    "f1": 0.861017
+  },
+  "experiments": [
+    {
+      "model_name": "RandomForest (n=200, max_depth=7)",
+      "cv_roc_auc": 0.775335,
+      "roc_auc": 0.832024,
+      "accuracy": 0.79,
+      "precision": 0.791667,
+      "recall": 0.95,
+      "f1": 0.863636
+    },
+    {
+      "model_name": "ExtraTrees (n=200, max_depth=8)",
+      "cv_roc_auc": 0.779762,
+      "roc_auc": 0.832143,
+      "accuracy": 0.77,
+      "precision": 0.767045,
+      "recall": 0.964286,
+      "f1": 0.85443
+    },
+    {
+      "model_name": "GradientBoosting (lr=0.05, depth=3)",
+      "cv_roc_auc": 0.773847,
+      "roc_auc": 0.8325,
+      "accuracy": 0.785,
+      "precision": 0.816993,
+      "recall": 0.892857,
+      "f1": 0.853242
+    },
+    {
+      "model_name": "HistGradientBoosting (max_iter=120)",
+      "cv_roc_auc": 0.769234,
+      "roc_auc": 0.818929,
+      "accuracy": 0.79,
+      "precision": 0.826667,
+      "recall": 0.885714,
+      "f1": 0.855172
+    },
+    {
+      "model_name": "AdaBoost (n=100, lr=0.5)",
+      "cv_roc_auc": 0.763579,
+      "roc_auc": 0.819464,
+      "accuracy": 0.775,
+      "precision": 0.798742,
+      "recall": 0.907143,
+      "f1": 0.849498
+    },
+    {
+      "model_name": "MLPClassifier (64-32, alpha=1.0)",
+      "cv_roc_auc": 0.605543,
+      "roc_auc": 0.81869,
+      "accuracy": 0.77,
+      "precision": 0.797468,
+      "recall": 0.9,
+      "f1": 0.845638
+    }
+  ]
+}
